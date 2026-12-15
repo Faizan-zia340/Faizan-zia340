@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="https://my-portfolio-six-gamma-83.vercel.app/images/og-banner.png" alt="Muhammad Faizan" width="760" />
+
+</div>
+
 # Hi, I'm Muhammad Faizan Zia 👋
 
 **Cloud Data Engineer | MERN Developer | Karachi, Pakistan**
