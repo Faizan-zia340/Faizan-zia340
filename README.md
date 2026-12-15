@@ -1,94 +1,36 @@
-# Hey, I'm Muhammad Faizan 👋
+# Muhammad Faizan
 
-### Full-Stack Developer × Cloud Data Engineer
+### Cloud Data Engineer and MERN Developer in Karachi
 
-I build things that matter — from scalable web apps to real-time data pipelines that process millions of events.
+I build data pipelines, MERN web apps and Solidity contracts. My focus is simple code, clear records and work that can be checked live.
 
-Working at **Property Mesh**, studying CS at **FUUAST Karachi**, and constantly shipping code.
+BS Computer Science student at FUUAST Karachi. Open to junior data engineering roles, MERN work and freelance projects.
 
----
+[Portfolio](https://my-portfolio-six-gamma-83.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/muhammadfaizan-zia/)
 
-## 🚀 What I Do
+## Featured projects
 
-**Full-Stack Development**: React, Node.js, MongoDB — Building products people actually use.  
-**Cloud Data Engineering**: AWS, Kafka, Snowflake — Designing pipelines that move data at scale.
+| Project | What it shows | Link |
+|---|---|---|
+| Penlix | Live AI content product built with the MERN stack, with credits, history and many languages | [Live site](https://penlix-ecru.vercel.app/) |
+| E Digi Shop | MERN ecommerce app with product browsing, cart flow and order handling | [Code](https://github.com/Faizan-zia340/E-Digi-Shop) · [Live site](https://e-digi-shop.vercel.app/) |
+| Qarz e Hasna | MERN microfinance app for clear loan and repayment records | [Code](https://github.com/Faizan-zia340/Qarz-e-Hasna) · [Live site](https://qarz-e-hasna.vercel.app/) |
+| Ecommerce Data Pipeline | AWS and Snowflake pipeline that cleans raw ecommerce data and prepares it for reporting | [Code](https://github.com/Faizan-zia340/ecommerce-data-pipeline-aws-snowflake) |
+| Kafka AWS MSK Pipeline | Real time streaming pipeline using Kafka on AWS MSK | [Code](https://github.com/Faizan-zia340/kafka-vpc-aws-msk-pipeline) |
+| Escrow Contract | Solidity escrow with a UUPS upgradeable proxy, tested on Sepolia | [Code](https://github.com/Faizan-zia340/blockchain-project) |
 
-Passionate about system design, real-time processing, and crafting solutions that solve real problems.
+## Skills
 
-Based in Karachi 🇵🇰 | Open to full-stack and data engineering roles.
+**Data:** Python, SQL, AWS, Azure, Snowflake, Kafka, Airflow
 
----
+**Web:** React, Node.js, Express, MongoDB, REST APIs
 
-## 💻 Tech Stack
+**Blockchain:** Solidity, Foundry, OpenZeppelin, ERC20, ERC721
 
-**Frontend & Backend**  
-`React.js` `Node.js` `Express.js` `MongoDB` `Firebase` `Tailwind CSS` `Redux` `Vite`
+## Current focus
 
-**Cloud & Data**  
-`AWS (S3, Lambda, Kinesis, Glue)` `Kafka` `Snowflake` `Airflow` `Python` `SQL` `dbt`
+• Data engineering at junior level, with clean pipelines and honest reporting
 
----
+• MERN products that solve a clear business problem
 
-## ⭐ Recent Work
-
-### 🔥 Cloud Data Engineering
-
-**[Kafka in VPC with AWS MSK Pipeline](https://github.com/Faizan-zia340/kafka-vpc-aws-msk-pipeline)**  
-Production Kafka streaming in a secure VPC. Multi-AZ failover, encryption, monitoring. The real deal.
-
-**[Real-time AIS → Snowflake](https://github.com/Faizan-zia340/realtime-ais-aws-snowflake-pipeline)**  
-Maritime vessel tracking pipeline. Kinesis ingests live data, Lambda transforms, Snowflake stores. Real-time analytics at scale.
-
-**[Ecommerce Pipeline (AWS + Snowflake)](https://github.com/Faizan-zia340/ecommerce-data-pipeline-aws-snowflake)**  
-End-to-end ETL for ecommerce. S3 raw data → Lambda/Glue transforms → Snowflake warehouse with SCD Type 2 slowly changing dimensions.
-
-**[S3 → Snowflake ETL Pipeline](https://github.com/Faizan-zia340/snowflake-s3-etl-pipeline)**  
-Automated workflows with data validation, schema management, incremental loading. Clean data in, insights out.
-
-**[Managed Airflow + Kinesis Pipeline](https://github.com/Faizan-zia340/ecommerce-datapipeline)**  
-Orchestrated data flows. Airflow schedules, Kinesis streams, Snowflake warehouses. Fully managed.
-
-### 💡 Full-Stack Development
-
-**[E-Digi Shop](https://github.com/Faizan-zia340/E-Digi-Shop)** → [Live](https://e-digi-shop.vercel.app)  
-Complete ecommerce platform. Browse products, add to cart, checkout, track orders. Full MERN stack with admin dashboard.
-
-**[Qarz-e-Hasna](https://github.com/Faizan-zia340/Qarz-e-Hasna)** → [Live](https://qarz-e-hasna.vercel.app)  
-Islamic microfinance app. Loan applications, tracking, transparent workflow. Built to make lending simple and Sharia-compliant.
-
-**[Verzo](https://github.com/Faizan-zia340/Verzo)** → [Live](https://verzo-ecru.vercel.app)  
-Modern web app with clean architecture. Responsive design, smooth UX, production-ready code.
-
----
-
-## 📊 Skills at a Glance
-
-| **Full-Stack** | **Cloud & Data** |
-|---|---|
-| React, Node.js, Express | AWS services, Kafka |
-| MongoDB, Firebase | Snowflake, Airflow |
-| REST APIs, auth flows | ETL/ELT, real-time streaming |
-| Product UI/UX | Data warehousing, analytics |
-
----
-
-## 🔗 Let's Connect
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/muhammad-faizan-289541255/)
-- 🌐 [Portfolio](https://my-portfolio-six-gamma-83.vercel.app/)
-- 💻 [GitHub](https://github.com/Faizan-zia340)
-- ✉️ ziafaizan340@gmail.com
-
----
-
-<div align="center">
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Faizan-zia340&show_icons=true&theme=radical&count_private=true)](https://github.com/Faizan-zia340)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Faizan-zia340&layout=compact&theme=radical)](https://github.com/Faizan-zia340)
-
-</div>
-
----
-
-*Building scalable code and data pipelines. Always learning. Always shipping.* 🚀
+• Learning in public through projects, comments and small builds
