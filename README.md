@@ -1,6 +1,4 @@
-<div align="center">
 
-<img src="https://my-portfolio-six-gamma-83.vercel.app/images/og-banner.png" alt="Muhammad Faizan" width="760" />
 
 ### Cloud Data Engineer · MERN Developer · Karachi
 
