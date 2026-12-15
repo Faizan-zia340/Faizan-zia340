@@ -1,36 +1,27 @@
-# Muhammad Faizan
+<div align="center">
 
-### Cloud Data Engineer and MERN Developer in Karachi
+<img src="https://my-portfolio-six-gamma-83.vercel.app/images/og-banner.png" alt="Muhammad Faizan" width="720" />
 
-I build data pipelines, MERN web apps and Solidity contracts. My focus is simple code, clear records and work that can be checked live.
+**Karachi · BSCS FUUAST · Property Mesh**
 
-BS Computer Science student at FUUAST Karachi. Open to junior data engineering roles, MERN work and freelance projects.
+[Portfolio](https://my-portfolio-six-gamma-83.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/muhammadfaizan-zia/) &nbsp;·&nbsp; [Penlix live](https://penlix-ecru.vercel.app/)
 
-[Portfolio](https://my-portfolio-six-gamma-83.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/muhammadfaizan-zia/)
+</div>
 
-## Featured projects
+Din mein Property Mesh ke liye web kaam, saath mein degree, aur raat ko aksar koi pipeline ya chhota product ban raha hota hai.
 
-| Project | What it shows | Link |
-|---|---|---|
-| Penlix | Live AI content product built with the MERN stack, with credits, history and many languages | [Live site](https://penlix-ecru.vercel.app/) |
-| E Digi Shop | MERN ecommerce app with product browsing, cart flow and order handling | [Code](https://github.com/Faizan-zia340/E-Digi-Shop) · [Live site](https://e-digi-shop.vercel.app/) |
-| Qarz e Hasna | MERN microfinance app for clear loan and repayment records | [Code](https://github.com/Faizan-zia340/Qarz-e-Hasna) · [Live site](https://qarz-e-hasna.vercel.app/) |
-| Ecommerce Data Pipeline | AWS and Snowflake pipeline that cleans raw ecommerce data and prepares it for reporting | [Code](https://github.com/Faizan-zia340/ecommerce-data-pipeline-aws-snowflake) |
-| Kafka AWS MSK Pipeline | Real time streaming pipeline using Kafka on AWS MSK | [Code](https://github.com/Faizan-zia340/kafka-vpc-aws-msk-pipeline) |
-| Escrow Contract | Solidity escrow with a UUPS upgradeable proxy, tested on Sepolia | [Code](https://github.com/Faizan-zia340/blockchain-project) |
+> Mera usool simple hai. Jo banaya hai wo chal kar dikhna chahiye, sirf likha hua nahi.
 
-## Skills
+**Live kaam**
 
-**Data:** Python, SQL, AWS, Azure, Snowflake, Kafka, Airflow
+[Penlix](https://penlix-ecru.vercel.app/) mera AI content product hai, credits, history aur bohat si languages ke saath. [E Digi Shop](https://e-digi-shop.vercel.app/) dukaan ke liye hai, cart aur order ke saath. [Qarz e Hasna](https://qarz-e-hasna.vercel.app/) qarz aur wapsi ke record ke liye hai.
 
-**Web:** React, Node.js, Express, MongoDB, REST APIs
+**Data wala kaam**
 
-**Blockchain:** Solidity, Foundry, OpenZeppelin, ERC20, ERC721
+AWS aur Snowflake par ecommerce pipeline raw data saaf karke report ke liye tayyar karti hai. Kafka MSK par real time streaming ka kaam hai. Dono ke code pinned repos mein hain.
 
-## Current focus
+**Roz ke tools**
 
-• Data engineering at junior level, with clean pipelines and honest reporting
+`Python` `SQL` `React` `Node.js` `MongoDB` `AWS` `Snowflake` `Kafka` `Airflow` `Solidity`
 
-• MERN products that solve a clear business problem
-
-• Learning in public through projects, comments and small builds
+Abhi junior data engineering role ki talaash hai. MERN ka kaam bhi leta hun.
