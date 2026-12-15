@@ -1,56 +1,83 @@
+# Muhammad Faizan Zia
 
+**Cloud Data Engineer | MERN Developer | Karachi, Pakistan**
 
-### Cloud Data Engineer · MERN Developer · Karachi
+I build data pipelines and full stack web applications. My work focuses on taking raw data, cleaning it, moving it through the cloud, and making it useful for reporting. I also build products that people can use, not just demos.
 
-[Portfolio](https://my-portfolio-six-gamma-83.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/muhammadfaizan-zia/) · [Email](mailto:ziafaizan340@gmail.com) · [Penlix live](https://penlix-ecru.vercel.app/)
+[Portfolio](https://my-portfolio-six-gamma-83.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/muhammadfaizan-zia/) | [Email](mailto:ziafaizan340@gmail.com)
 
-</div>
+## What I Am Working On
 
-I build two kinds of systems. Data pipelines that turn raw files and events into tables a business can report on. Web products that are live, with real users, credits and history. Everything below can be opened and checked.
+I am looking for a junior data engineering role in Karachi or remotely. I am continuing to improve my AWS skills and learning Azure and Databricks. I am currently working as a Full Stack Developer at Property Mesh.
 
-**Proof, not claims:** 3 live products · 2 cloud pipelines with code · 22 blockchain assignments tested · final year BSCS, FUUAST, graduating February 2027 · full stack developer at Property Mesh
+## Featured Projects
 
----
+### Ecommerce Data Pipeline
 
-## Start here
+Built a pipeline that moves ecommerce data from AWS to Snowflake. The pipeline cleans and models the raw data so it is ready for reporting.
 
-| Open this | What you will see |
-|---|---|
-| [Penlix](https://penlix-ecru.vercel.app/) | Live AI content product. Credits, history, PDF analysis, many languages, one language per post from heading to FAQ |
-| [Ecommerce pipeline](https://github.com/Faizan-zia340/ecommerce-data-pipeline-aws-snowflake) | AWS to Snowflake. Raw ecommerce data cleaned, modelled and ready for reporting |
-| [Kafka MSK pipeline](https://github.com/Faizan-zia340/kafka-vpc-aws-msk-pipeline) | Real time events through Kafka on AWS MSK, no nightly batch wait |
-| [Escrow contract](https://github.com/Faizan-zia340/blockchain-project) | Solidity escrow on UUPS proxy, Foundry tested, run on Sepolia |
+[View project](https://github.com/Faizan-zia340/ecommerce-data-pipeline-aws-snowflake)
 
-## How I build
+### Kafka Real Time Pipeline
 
-```text
-Raw data → S3 / Kafka → Python clean → Snowflake model → report ready table
-User → React → Node API → MongoDB → credits, history, live product
-```
+Designed a real time event pipeline with Kafka on AWS MSK. Data is processed as it arrives instead of waiting for a nightly batch job.
 
-Small code. Clear records. A fix is not done until it is tested and seen live.
+[View project](https://github.com/Faizan-zia340/kafka-vpc-aws-msk-pipeline)
 
-## Also live
+### Penlix
 
-• [E Digi Shop](https://e-digi-shop.vercel.app/) MERN ecommerce, cart and orders · [code](https://github.com/Faizan-zia340/E-Digi-Shop)
-• [Qarz e Hasna](https://qarz-e-hasna.vercel.app/) loan and repayment records · [code](https://github.com/Faizan-zia340/Qarz-e-Hasna)
+A live AI content platform with credits, history, PDF analysis, and support for multiple languages.
 
-## Stack
+[Open Penlix](https://penlix-ecru.vercel.app/) | [View source](https://github.com/Faizan-zia340/Penlix)
 
-**Data** Python · SQL · AWS · Snowflake · Kafka · Airflow · Azure
-**Web** React · Node.js · Express · MongoDB · Next.js
-**Chain** Solidity · Foundry · OpenZeppelin
+### Blockchain Escrow
 
-## Now
+A Solidity escrow contract built with an upgradeable UUPS proxy and tested using Foundry. The project was deployed and tested on Sepolia.
 
-• Junior data engineering role hunt, Karachi or remote
-• Small AWS builds in public, one lesson written per build
-• Azure and Databricks next, after AWS
+[View project](https://github.com/Faizan-zia340/blockchain-project)
 
-<div align="center">
+## Other Projects
+
+### E Digi Shop
+
+A MERN ecommerce application with a shopping cart, order management, and user accounts.
+
+[Live project](https://e-digi-shop.vercel.app/) | [Source code](https://github.com/Faizan-zia340/E-Digi-Shop)
+
+### Qarz e Hasna
+
+A web application for recording loans and repayments.
+
+[Live project](https://qarz-e-hasna.vercel.app/) | [Source code](https://github.com/Faizan-zia340/Qarz-e-Hasna)
+
+## Skills
+
+**Data Engineering**
+
+Python, SQL, AWS, Snowflake, Apache Kafka, Apache Airflow, and Azure
+
+**Web Development**
+
+React, Next.js, Node.js, Express, MongoDB, HTML, CSS, and JavaScript
+
+**Blockchain**
+
+Solidity, Foundry, and OpenZeppelin
+
+**Tools**
+
+Git, GitHub, Docker, Linux, and VS Code
+
+## Education
+
+BSCS at Federal Urdu University of Arts, Science and Technology
+
+Expected graduation: February 2027
+
+## GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Faizan-zia340&show_icons=true&theme=tokyonight&hide_border=true)
 
-**Open to work. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/muhammadfaizan-zia/).**
+## Contact
 
-</div>
+The fastest way to reach me is through [LinkedIn](https://www.linkedin.com/in/muhammadfaizan-zia/) or [email](mailto:ziafaizan340@gmail.com).
