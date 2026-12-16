@@ -1,113 +1,143 @@
 <div align="center">
-# Hi, I'm Muhammad Faizan Zia 👋
 
-## Cloud Data Engineer | MERN Developer | Karachi, Pakistan
+<h1>Hi, I'm Muhammad Faizan Zia</h1>
+
+<h2>Cloud Data Engineer | MERN Developer | Karachi, Pakistan</h2>
+
+<a href="https://my-portfolio-six-gamma-83.vercel.app/">Portfolio</a>
+&nbsp;&nbsp;|&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/muhammadfaizan-zia/">LinkedIn</a>
+&nbsp;&nbsp;|&nbsp;&nbsp;
+<a href="mailto:ziafaizan340@gmail.com">Email</a>
+
 </div>
 
+I build reliable data pipelines, cloud based analytics solutions, and modern full stack applications. My work focuses on transforming raw data into dependable reporting systems and creating useful digital products with practical user experiences.
 
-Welcome to my GitHub profile. I build scalable data pipelines and full stack web applications. I enjoy turning raw data into useful reporting tables and building live digital products that real people can use.
+<h2>Current Focus</h2>
 
-[Portfolio](https://my-portfolio-six-gamma-83.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/muhammadfaizan-zia/) | [Email](mailto:ziafaizan340@gmail.com)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Data Engineering</b><br><br>
+      Building cloud pipelines with AWS, Apache Kafka, Apache Airflow, Snowflake, Python, and SQL.
+    </td>
+    <td width="50%" valign="top">
+      <b>Full Stack Development</b><br><br>
+      Developing complete MERN applications with React, Node.js, Express, and MongoDB.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Cloud Growth</b><br><br>
+      Expanding my experience with Azure and Databricks.
+    </td>
+    <td width="50%" valign="top">
+      <b>Career Direction</b><br><br>
+      Seeking junior data engineering opportunities in Karachi or remotely.
+    </td>
+  </tr>
+</table>
 
-## What I'm Doing Now
+<h2>Technical Skills</h2>
 
-- Building cloud data pipelines with AWS, Apache Kafka, Apache Airflow, and Snowflake
-- Developing live full stack applications with React, Node.js, Express, and MongoDB
-- Learning Azure and Databricks
-- Working as a Full Stack Developer at Property Mesh
-- Looking for a junior data engineering role in Karachi or remotely
+<table>
+  <tr>
+    <th align="left">Category</th>
+    <th align="left">Technologies</th>
+  </tr>
+  <tr>
+    <td><b>Cloud and Data</b></td>
+    <td>AWS, Python, SQL, Apache Kafka, Apache Airflow, Snowflake, Azure, Databricks</td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td>MongoDB, relational databases</td>
+  </tr>
+  <tr>
+    <td><b>Web Development</b></td>
+    <td>React, Next.js, HTML, CSS, JavaScript, Node.js, Express</td>
+  </tr>
+  <tr>
+    <td><b>Blockchain</b></td>
+    <td>Solidity, Foundry, OpenZeppelin</td>
+  </tr>
+  <tr>
+    <td><b>Developer Tools</b></td>
+    <td>Git, GitHub, Docker, Linux, VS Code</td>
+  </tr>
+</table>
 
-## Technical Skills
+<h2>Featured Projects</h2>
 
-### Cloud and Data Engineering
+<table>
+  <tr>
+    <th align="left">Project</th>
+    <th align="left">Overview</th>
+  </tr>
+  <tr>
+    <td><b>Ecommerce Data Pipeline</b></td>
+    <td>AWS to Snowflake pipeline for cleaning, modeling, and preparing ecommerce data for reporting.<br><a href="https://github.com/Faizan-zia340/ecommerce-data-pipeline-aws-snowflake">View Project</a></td>
+  </tr>
+  <tr>
+    <td><b>Kafka Real Time Pipeline</b></td>
+    <td>Event pipeline built with Kafka on AWS MSK for real time processing and downstream delivery.<br><a href="https://github.com/Faizan-zia340/kafka-vpc-aws-msk-pipeline">View Project</a></td>
+  </tr>
+  <tr>
+    <td><b>Penlix</b></td>
+    <td>AI content platform with credits, history, PDF analysis, and multilingual support.<br><a href="https://penlix-ecru.vercel.app/">Open Live Project</a> | <a href="https://github.com/Faizan-zia340/Penlix">View Source</a></td>
+  </tr>
+  <tr>
+    <td><b>Blockchain Escrow</b></td>
+    <td>Upgradeable UUPS escrow contract developed with Solidity and thoroughly tested using Foundry on Sepolia.<br><a href="https://github.com/Faizan-zia340/blockchain-project">View Project</a></td>
+  </tr>
+</table>
 
-- Cloud platforms: AWS
-- Data processing: Python and SQL
-- Data pipelines: Apache Kafka and Apache Airflow
-- Data warehousing: Snowflake
-- Databases: MongoDB and relational databases
-- Currently learning: Azure and Databricks
+<h2>Other Projects</h2>
 
-### Web Development
+<table>
+  <tr>
+    <td><b>E Digi Shop</b><br>MERN ecommerce platform with cart, order management, and account features.<br><a href="https://e-digi-shop.vercel.app/">Live Project</a> | <a href="https://github.com/Faizan-zia340/E-Digi-Shop">Source Code</a></td>
+    <td><b>Qarz e Hasna</b><br>Web application for recording loans and repayments.<br><a href="https://qarz-e-hasna.vercel.app/">Live Project</a> | <a href="https://github.com/Faizan-zia340/Qarz-e-Hasna">Source Code</a></td>
+  </tr>
+</table>
 
-- Frontend: React, Next.js, HTML, CSS, and JavaScript
-- Backend: Node.js and Express
-- Database: MongoDB
-- Tools: Git, GitHub, Docker, Linux, and VS Code
+<h2>Experience</h2>
 
-### Blockchain
+<b>Full Stack Developer</b><br>
+Property Mesh
 
-- Solidity
-- Foundry
-- OpenZeppelin
+<h2>Education</h2>
 
-## Featured Projects
-
-### Ecommerce Data Pipeline
-
-An AWS to Snowflake pipeline that cleans and models ecommerce data and prepares it for reporting.
-
-[View Project](https://github.com/Faizan-zia340/ecommerce-data-pipeline-aws-snowflake)
-
-### Kafka Real Time Pipeline
-
-A real time event pipeline built with Kafka on AWS MSK. It processes incoming events instead of waiting for a nightly batch job.
-
-[View Project](https://github.com/Faizan-zia340/kafka-vpc-aws-msk-pipeline)
-
-### Penlix
-
-A live AI content platform with credits, history, PDF analysis, and support for multiple languages.
-
-[Open Penlix](https://penlix-ecru.vercel.app/) | [View Source](https://github.com/Faizan-zia340/Penlix)
-
-### Blockchain Escrow
-
-A Solidity escrow contract built with an upgradeable UUPS proxy and tested using Foundry. It was deployed and tested on Sepolia.
-
-[View Project](https://github.com/Faizan-zia340/blockchain-project)
-
-## Other Projects
-
-### E Digi Shop
-
-A MERN ecommerce application with shopping cart, order management, and user account features.
-
-[Live Project](https://e-digi-shop.vercel.app/) | [Source Code](https://github.com/Faizan-zia340/E-Digi-Shop)
-
-### Qarz e Hasna
-
-A web application for recording loans and repayments.
-
-[Live Project](https://qarz-e-hasna.vercel.app/) | [Source Code](https://github.com/Faizan-zia340/Qarz-e-Hasna)
-
-## Experience
-
-**Full Stack Developer** | Property Mesh
-
-## Education
-
-**Bachelor of Science in Computer Science**
-
-Federal Urdu University of Arts, Science and Technology
-
+<b>Bachelor of Science in Computer Science</b><br>
+Federal Urdu University of Arts, Science and Technology<br>
 Expected graduation: February 2027
 
-## GitHub Stats
+<h2>GitHub Overview</h2>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Faizan-zia340&show_icons=true&theme=tokyonight&hide_border=true)
+<div align="center">
 
-## Let's Connect
+<img src="https://github-readme-stats.vercel.app/api?username=Faizan-zia340&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics">
 
-- Email: [ziafaizan340@gmail.com](mailto:ziafaizan340@gmail.com)
-- LinkedIn: [Muhammad Faizan Zia](https://www.linkedin.com/in/muhammadfaizan-zia/)
-- Portfolio: [my-portfolio-six-gamma-83.vercel.app](https://my-portfolio-six-gamma-83.vercel.app/)
-- GitHub: [@Faizan-zia340](https://github.com/Faizan-zia340)
+</div>
 
-## Looking For
+<h2>Connect</h2>
 
-- Junior data engineering roles in Karachi or remote positions
-- Entry level cloud engineering opportunities
-- Collaboration on data, cloud, and MERN projects
-
-Feel free to reach out. I am always open to learning and building useful things. 👋
+<table>
+  <tr>
+    <td><b>Email</b></td>
+    <td><a href="mailto:ziafaizan340@gmail.com">ziafaizan340@gmail.com</a></td>
+  </tr>
+  <tr>
+    <td><b>LinkedIn</b></td>
+    <td><a href="https://www.linkedin.com/in/muhammadfaizan-zia/">Muhammad Faizan Zia</a></td>
+  </tr>
+  <tr>
+    <td><b>Portfolio</b></td>
+    <td><a href="https://my-portfolio-six-gamma-83.vercel.app/">View Portfolio</a></td>
+  </tr>
+  <tr>
+    <td><b>GitHub</b></td>
+    <td><a href="https://github.com/Faizan-zia340">Faizan-zia340</a></td>
+  </tr>
+</table>
