@@ -1,12 +1,9 @@
 <div align="center">
-
-<img src="https://my-portfolio-six-gamma-83.vercel.app/images/og-banner.png" alt="Muhammad Faizan" width="760" />
-
-</div>
-
 # Hi, I'm Muhammad Faizan Zia 👋
 
 **Cloud Data Engineer | MERN Developer | Karachi, Pakistan**
+</div>
+
 
 Welcome to my GitHub profile. I build scalable data pipelines and full stack web applications. I enjoy turning raw data into useful reporting tables and building live digital products that real people can use.
 
