@@ -1,7 +1,7 @@
 <div align="center">
 # Hi, I'm Muhammad Faizan Zia 👋
 
-### Cloud Data Engineer | MERN Developer | Karachi, Pakistan
+## Cloud Data Engineer | MERN Developer | Karachi, Pakistan
 </div>
 
 
