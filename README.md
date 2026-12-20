@@ -8,6 +8,8 @@
 &nbsp;&nbsp;|&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/muhammadfaizan-zia/">LinkedIn</a>
 &nbsp;&nbsp;|&nbsp;&nbsp;
+<a href="https://www.fiverr.com/faizy_sheikh340">Fiverr</a>
+&nbsp;&nbsp;|&nbsp;&nbsp;
 <a href="mailto:ziafaizan340@gmail.com">Email</a>
 
 </div>
@@ -135,6 +137,10 @@ Expected graduation: February 2027
   <tr>
     <td><b>Portfolio</b></td>
     <td><a href="https://my-portfolio-six-gamma-83.vercel.app/">View Portfolio</a></td>
+  </tr>
+  <tr>
+    <td><b>Fiverr</b></td>
+    <td><a href="https://www.fiverr.com/faizy_sheikh340">faizy_sheikh340</a></td>
   </tr>
   <tr>
     <td><b>GitHub</b></td>
